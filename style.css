@@ -1,0 +1,53 @@
+@import url("https://fonts.googleapis.com/css2?family=BBH+Hegarty&family=Bebas+Neue&family=Bungee&family=Henny+Penny&family=Michroma&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Smokum&display=swap");
+
+:root {
+  --background-color: #525661;
+  --text-color: #ffff;
+  --first-color: #750202;
+  --second-color: #c90606;
+  --font-family: "Poppins", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--background-color);
+  font-family: "Poppins", sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px;
+  border-bottom: 2px solid rgba(0 0 0 / 30%);
+  box-shadow: 0 5px 40px rgba(0 0 0 / 50%);
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  list-style: none;
+  gap: 40px;
+}
+
+.nav-item li a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: 900;
+}
+
+.nav-item li a.join {
+  background-color: var(--first-color);
+  padding: 10px 15px;
+  border-radius: 50px;
+  box-shadow: 0 5px 20px rgba(0 0 0 / 50%);
+}
+
+.nav-item li a.join:hover {
+  background-color: var(--second-color);
+}
