@@ -36,9 +36,34 @@ body {
 }
 
 .nav-item li a {
+  display: inline-block;
+  position: relative;
   text-decoration: none;
   color: var(--text-color);
   font-weight: 900;
+}
+
+.nav-item a[aria-current="page"]::after {
+  content: "";
+  display: block;
+  width: 100%;
+  margin: 4px auto 0;
+  border-bottom: 2px solid var(--second-color);
+}
+
+.nav-item li a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  left: 0;
+  bottom: -2px;
+  height: 4px;
+  background-color: var(--second-color);
+  transition: width 0.3s;
+}
+
+.nav-item li a:hover::after {
+  width: 100%;
 }
 
 .nav-item li a.join {
@@ -50,4 +75,5 @@ body {
 
 .nav-item li a.join:hover {
   background-color: var(--second-color);
+  box-shadow: inset 0 0 30px rgba(0 0 0 / 20%);
 }
