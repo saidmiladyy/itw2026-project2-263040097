@@ -3,20 +3,63 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>IPTEK-V</title>
+    <title>IPTEK-V | Ekstrakurikuler Teknologi</title>
+
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header>
-      <nav class="navbar">
-        <div class="logo"><img src="assets/icon/Iptek logo.svg" alt="logo-iptek" /></div>
-        <ul class="nav-item">
-          <li><a href="home.html" aria-current="page">HOME</a></li>
-          <li><a href="about.html">ABOUT</a></li>
-          <li><a href="divisi.html">DIVISION</a></li>
-          <li><a class="join" href="join.html">JOIN US</a></li>
-        </ul>
+    <header class="navbar">
+      <div class="pembungkus pembungkus-nav">
+        <a href="home.html" class="logo">
+          <img src="assets/img/iptek.png" alt="iptek logo" class="logo-ip" />
+          <span class="logo-text">IPTEK-<span class="red-logo">V</span></span>
+        </a>
+
+        <!-- Navbar HP -->
+        <input type="checkbox" id="menu-toggle" class="menu-checkbox" />
+        <label for="menu-toggle" class="menu-tombol" aria-label="Buka Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+      </div>
+      <!-- Navbar item -->
+
+      <nav class="nav-menu">
+        <a href="home.html" class="nav-link active">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="divis.html" class="nav-link">Division</a>
+        <a href="join.html" class="btn-nav">Join Us</a>
       </nav>
     </header>
+
+    <!-- MAIN SECTION -->
+    <main>
+      <!-- HERO SECTION -->
+
+      <!-- KOLOM KIRI | LOGO MENGAMBANG -->
+      <section class="hero">
+        <img src="assets/icon/Iptek logo.svg" alt="Iptek Logo" class="hero-logo" />
+
+        <!-- KOLOM KANAN | DESKRIPSI -->
+        <div class="hero-teks">
+          <div class="sambutan anim-muncul">
+            <span class="titik-merah"></span>
+            Welcome To
+          </div>
+
+          <h1 class="anim-muncul delay1">IPTEK <span class="red">V</span></h1>
+
+          <p class="anim-muncul delay2">
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sequi nobis sunt neque illum iusto possimus temporibus nihil suscipit fugit ex minima adipisci cupiditate hic dolorem eligendi deleniti eius, sapiente ad!
+          </p>
+
+          <div class="anim-muncul btn-grup delay3">
+            <a href="about.html" class="btn-utama">About Us</a>
+            <a href="divis.html" class="btn-dua">Lihat Divisi</a>
+          </div>
+        </div>
+      </section>
+    </main>
   </body>
 </html>
